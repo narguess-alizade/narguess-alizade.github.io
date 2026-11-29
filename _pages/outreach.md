@@ -9,9 +9,9 @@ nav_order: 4
 
 ## Leadership & Service
 
-- **APS Student Ambassador**, American Physical Society (2026–2027)
-- **APS-DBIO Student Committee Member**, American Physical Society, Division of Biological Physics (2026–2028)
-- **Physics Graduate Student Representative**, Virginia Tech Physics Graduate Committee (2026–2028)
+- **APS Student Ambassador**, American Physical Society (2026–present)
+- **APS-DBIO Student Committee Member**, American Physical Society, Division of Biological Physics (2026–present)
+- **Physics Graduate Student Representative**, Virginia Tech Physics Graduate Committee (2026–present)
 
 ## Community Building
 

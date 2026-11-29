@@ -25,3 +25,20 @@ cv:
         studyType: BSc.
         start_date: 2018
         end_date: 2022
+
+    Honors and Awards:
+      - title: James R. Dunn Award
+        date: 2026
+        awarder: Department of Physics, Virginia Tech
+
+      - title: ACS Virginia Polytechnic Student Chapter Scholarship Award
+        date: 2025
+        awarder: American Chemical Society, Rubber Band Division
+
+      - title: CSMBP Travel Award
+        date: 2025
+        awarder: Center for Soft Matter and Biological Physics, Virginia Tech
+
+      - title: "First Prize, Annual Departmental Poster Session"
+        date: 2024
+        awarder: Department of Physics, Virginia Tech

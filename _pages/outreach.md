@@ -15,6 +15,5 @@ nav_order: 4
 
 ## Community Building
 
-- **Founder & Co-organizer**, Soft Matter & Biological Physics Journal Club, Virginia Tech (2025–Present)
-- **President**, Physics Students Scientific Association, Shahid Beheshti University (2019–2021)
-- **Co-founder & Organizer**, Physics Café, weekly scientific gathering, Shahid Beheshti University (2019–2021)
+- **President**, Physics Students Scientific Association, Beheshti University (2019–2021)
+- **Co-founder & Organizer**, Physics Café, weekly scientific gathering, Beheshti University (2019–2021)

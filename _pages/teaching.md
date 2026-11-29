@@ -13,7 +13,7 @@ nav_order: 3
 - Introductory Quantum Mechanics (PHYS 4455)
 - General Physics (PHYS 2215, 2216, 2305, 2306)
 
-## Shahid Beheshti University — Teaching Assistant (2020–2022)
+## Beheshti University — Teaching Assistant (2020–2022)
 
 - Thermodynamics & Statistical Mechanics II
 - Solid State Physics I

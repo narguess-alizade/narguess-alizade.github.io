@@ -422,6 +422,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/when-nietzsche-wept/";
+            },},{id: "books-the-pleasure-of-finding-things-out",
+          title: 'The Pleasure of Finding Things Out',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the-pleasure-of-finding-things-out/";
             },},{id: "books-biological-physics-energy-information-life",
           title: 'Biological Physics: Energy, Information, Life',
           description: "",

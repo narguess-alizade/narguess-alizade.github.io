@@ -15,14 +15,14 @@ cv:
       - institution: Virginia Tech
         location: USA
         area: Physics
-        studyType: MSc.
+        studyType: M.Sc.
         start_date: 2023
         end_date: 2025
 
       - institution: Beheshti University
         location: Tehran, Iran
         area: Physics
-        studyType: BSc.
+        studyType: B.Sc.
         start_date: 2018
         end_date: 2022
 

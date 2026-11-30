@@ -16,4 +16,4 @@ nav_order: 4
 ## Community Building
 
 - **President**, Physics Students Scientific Association, Beheshti University (2019–2021)
-- **Co-founder & Organizer**, Physics Café, weekly scientific gathering, Beheshti University (2019–2021)
+- **Co-organizer**, Physics Café, weekly scientific gathering, Beheshti University (2019–2021)
